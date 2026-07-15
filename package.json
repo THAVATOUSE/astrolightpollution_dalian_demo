@@ -1,0 +1,22 @@
+{
+  "name": "dalian-light-pollution-webgis",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host localhost",
+    "start": "vite --host localhost --port 5200 --strictPort",
+    "tiles:extract": "node scripts/extract-world-atlas-tiles.mjs",
+    "build": "vite build",
+    "preview": "vite preview --host localhost"
+  },
+  "dependencies": {
+    "geotiff": "^2.1.3",
+    "ol": "^7.3.0",
+    "vue": "^3.3.11"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^4.5.2",
+    "vite": "^5.0.10"
+  }
+}

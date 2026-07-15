@@ -1,0 +1,29 @@
+{
+  "creator" : "CreateMapTilePackage ArcGIS Pro",
+  "name" : "world_atlas_2015_light_pollution",
+  "guid" : "5BBBD15C-206A-456F-874E-66307A3AE1DC",
+  "version" : 1.0,
+  "created" : 0,
+  "snippet" : "World Atlas 2015 global light pollution tiles",
+  "description" : "",
+  "summary" : "World Atlas 2015 global light pollution tiles",
+  "title" : "world_atlas_2015_light_pollution",
+  "tags" : "light pollution, world atlas, night sky, raster",
+  "type" : "Compact Tile Package",
+  "typeKeywords" : [
+    "Compact Tile Package",
+    "Tile Package",
+    "tpkx"
+  ],
+  "thumbnail" : "./thumbnail.png",
+  "extent" : {
+    "xmin" : -180.00000000000003,
+    "ymin" : -59.995775115499924,
+    "xmax" : 179.99985600000005,
+    "ymax" : 85.054166864500104,
+    "spatialReference" : {
+      "wkid" : 4326,
+      "latestWkid" : 4326
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "source": "E:\\aaaaaweb\\class\\Atlas\\world_atlas_2015_light_pollution.tpkx",
+  "title": "world_atlas_2015_light_pollution",
+  "extent": {
+    "xmin": -180.00000000000003,
+    "ymin": -59.995775115499924,
+    "xmax": 179.99985600000005,
+    "ymax": 85.0541668645001,
+    "spatialReference": {
+      "wkid": 4326,
+      "latestWkid": 4326
+    }
+  },
+  "spatialReference": {
+    "wkid": 102100,
+    "latestWkid": 3857,
+    "xyTolerance": 0.001,
+    "zTolerance": 0.001,
+    "mTolerance": 0.001,
+    "falseX": -20037700,
+    "falseY": -30241100,
+    "xyUnits": 148923141.92838538,
+    "falseZ": -100000,
+    "zUnits": 10000,
+    "falseM": -100000,
+    "mUnits": 10000
+  },
+  "minLOD": 0,
+  "maxLOD": 9,
+  "tileUrl": "/tiles/world_atlas/{z}/{x}/{y}.png",
+  "generatedAt": "2026-06-14T00:24:00.414Z",
+  "totalTiles": 248545,
+  "skippedEntries": 144671,
+  "tilesByLevel": {
+    "0": 1,
+    "1": 4,
+    "2": 12,
+    "3": 48,
+    "4": 192,
+    "5": 736,
+    "6": 2944,
+    "7": 11648,
+    "8": 46592,
+    "9": 186368
+  }
+}
